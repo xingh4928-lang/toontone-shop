@@ -1,0 +1,1262 @@
+[
+  {
+    "slug": "spongebob",
+    "name": "SpongeBob",
+    "series": "SpongeBob SquarePants",
+    "category": "Cartoon",
+    "emoji": "🧽",
+    "difficulty": "Medium",
+    "description": "SpongeBob SquarePants has one of the most recognizable color palettes in cartoon history — but can you match the exact shade of his yellow body? Or the precise turquoise of his eyes? This challenge tests your color memory across 5 distinct body parts.",
+    "difficultyReason": "While most people know SpongeBob is yellow, getting the exact shade, the eye color, and the brown tones right is harder than it looks.",
+    "tips": [
+      "Don't trust your first instinct. Most people oversaturate cartoon colors in memory.",
+      "Check the brightness. Cartoon characters often use slightly muted base colors, not full saturation.",
+      "Compare adjacent parts. The relative contrast between body, eyes, and tie is what makes the character look right.",
+      "Try matching the body first. It's usually the most distinctive color and sets a reference point.",
+      "Use the preview panel. Toggle between your guess and the target to train your eye for small deltas."
+    ],
+    "mistakes": [
+      "Going too bright on the yellow — SpongeBob's body is more of a warm, muted gold than pure #FFFF00.",
+      "Forgetting the eye color entirely — many players default to white or black eyes and lose points.",
+      "Mixing up warm and cool browns — the pants are a warm, earthy brown, not a cool gray-brown."
+    ],
+    "parts": [
+      {
+        "id": "body",
+        "label": "Body",
+        "h": 51,
+        "s": 95,
+        "b": 95,
+        "description": "The main body color.",
+        "tricky": "Most players oversaturate or brighten this part."
+      },
+      {
+        "id": "eyes",
+        "label": "Eyes",
+        "h": 187,
+        "s": 85,
+        "b": 75,
+        "description": "Eye color.",
+        "tricky": "Small detail often overlooked."
+      },
+      {
+        "id": "tie",
+        "label": "Tie",
+        "h": 5,
+        "s": 90,
+        "b": 90,
+        "description": "Necktie accessory color.",
+        "tricky": "Can be surprisingly specific in hue."
+      },
+      {
+        "id": "pants",
+        "label": "Pants",
+        "h": 28,
+        "s": 75,
+        "b": 45,
+        "description": "Pants or lower body color.",
+        "tricky": "Value and saturation are easy to misjudge."
+      },
+      {
+        "id": "shoes",
+        "label": "Shoes",
+        "h": 0,
+        "s": 0,
+        "b": 10,
+        "description": "Shoe color.",
+        "tricky": "Dark parts can be mistaken for pure black."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does SpongeBob have?",
+        "a": "SpongeBob has 5 color parts: body (yellow), eyes (turquoise), tie (red), pants (brown), and shoes (black)."
+      },
+      {
+        "q": "What difficulty is SpongeBob?",
+        "a": "Medium. While most people know SpongeBob is yellow, getting the exact shade, the eye color, and the brown tones right is harder than it looks."
+      },
+      {
+        "q": "Can I replay SpongeBob multiple times?",
+        "a": "Yes — practice mode has no limit on attempts. Play as many times as you want."
+      },
+      {
+        "q": "Why isn't SpongeBob in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. SpongeBob could show up any day — check back tomorrow."
+      }
+    ]
+  },
+  {
+    "slug": "pikachu",
+    "name": "Pikachu",
+    "series": "Pokémon",
+    "category": "Cartoon",
+    "emoji": "⚡",
+    "difficulty": "Easy",
+    "description": "Pikachu is the world's most famous electric mouse. Its bright yellow body, red cheeks, and brown tail stripes are instantly recognizable — but how close can you get to the real colors?",
+    "difficultyReason": "Pikachu's palette is simple and iconic, making it a great starting character for new players.",
+    "tips": [
+      "Start with the body yellow. It's the largest and most recognizable part of the character.",
+      "The red cheeks are a warm, saturated red — not orange or pink.",
+      "Pay attention to the tail stripes. They're a warm brown, not black.",
+      "Keep the ears simple. The black tips are small but scoreable.",
+      "Use the part-by-part approach to lock in each color before submitting."
+    ],
+    "mistakes": [
+      "Making the yellow too green or too orange. Pikachu's yellow is a warm, bright golden yellow.",
+      "Using pink instead of red for the cheeks.",
+      "Forgetting the tail stripes entirely — they're part of the score."
+    ],
+    "parts": [
+      {
+        "id": "body",
+        "label": "Body",
+        "h": 52,
+        "s": 95,
+        "b": 98,
+        "description": "The main body color.",
+        "tricky": "Most players oversaturate or brighten this part."
+      },
+      {
+        "id": "cheeks",
+        "label": "Cheeks",
+        "h": 5,
+        "s": 92,
+        "b": 92,
+        "description": "Cheek marking color.",
+        "tricky": "Small markings are easy to forget."
+      },
+      {
+        "id": "ears",
+        "label": "Ear Tips",
+        "h": 0,
+        "s": 0,
+        "b": 8,
+        "description": "Ear patch or ear tip color.",
+        "tricky": "Ear details are often overlooked."
+      },
+      {
+        "id": "tail",
+        "label": "Tail Stripes",
+        "h": 30,
+        "s": 75,
+        "b": 45,
+        "description": "Tail stripe color.",
+        "tricky": "Tail details are small and specific."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Pikachu have?",
+        "a": "Pikachu has 4 color parts: body (yellow), cheeks (red), ear tips (black), and tail stripes (brown)."
+      },
+      {
+        "q": "What difficulty is Pikachu?",
+        "a": "Easy. Pikachu's palette is simple and iconic, making it a great starting character."
+      },
+      {
+        "q": "Can I replay Pikachu multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Pikachu in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Pikachu could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "stitch",
+    "name": "Stitch",
+    "series": "Lilo & Stitch",
+    "category": "Cartoon",
+    "emoji": "👽",
+    "difficulty": "Medium",
+    "description": "Stitch is a blue alien experiment with a deceptively simple color scheme. His deep blue body, pink ear patches, and light belly create a surprisingly tricky palette to match from memory.",
+    "difficultyReason": "Stitch's blue is not a standard sky blue — it's a deep, slightly teal alien blue that most people misremember.",
+    "tips": [
+      "The body blue is darker than you think. Don't go too bright or too cyan.",
+      "The ear patches are a soft pink, not red or magenta.",
+      "The belly is a lighter, desaturated blue — almost lavender in some lighting.",
+      "Compare the body and belly side by side to get the value difference right.",
+      "Trust the reference preview over your memory of the character."
+    ],
+    "mistakes": [
+      "Using a bright cyan for the body instead of a deep teal-blue.",
+      "Making the ear patches too saturated or too red.",
+      "Making the belly too dark — it should be noticeably lighter than the body."
+    ],
+    "parts": [
+      {
+        "id": "body",
+        "label": "Body",
+        "h": 205,
+        "s": 82,
+        "b": 55,
+        "description": "The main body color.",
+        "tricky": "Most players oversaturate or brighten this part."
+      },
+      {
+        "id": "ears",
+        "label": "Ear Patches",
+        "h": 330,
+        "s": 75,
+        "b": 78,
+        "description": "Ear patch or ear tip color.",
+        "tricky": "Ear details are often overlooked."
+      },
+      {
+        "id": "belly",
+        "label": "Belly",
+        "h": 210,
+        "s": 35,
+        "b": 82,
+        "description": "Belly or underbelly color.",
+        "tricky": "Lighter underbelly needs subtle value shift."
+      },
+      {
+        "id": "eyes",
+        "label": "Eyes",
+        "h": 0,
+        "s": 0,
+        "b": 8,
+        "description": "Eye color.",
+        "tricky": "Small detail often overlooked."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Stitch have?",
+        "a": "Stitch has 4 color parts: body (blue), ear patches (pink), belly (light blue), and eyes (black)."
+      },
+      {
+        "q": "What difficulty is Stitch?",
+        "a": "Medium. Stitch's blue is a deep teal that most people misremember."
+      },
+      {
+        "q": "Can I replay Stitch multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Stitch in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Stitch could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "goku",
+    "name": "Goku",
+    "series": "Dragon Ball",
+    "category": "Anime",
+    "emoji": "🥋",
+    "difficulty": "Medium",
+    "description": "Son Goku's orange gi, blue undershirt, and black hair are hallmarks of anime hero design. Matching his colors means nailing the warm orange and the specific blue tone.",
+    "difficultyReason": "Goku's orange gi is a specific warm orange, and the blue undershirt is often misremembered as darker or more purple than it really is.",
+    "tips": [
+      "The gi orange is warm and slightly muted, not neon.",
+      "The undershirt is a medium blue, not navy or sky blue.",
+      "Hair is black — but watch the brightness, not pure #000000.",
+      "Skin tone is medium tan with warm undertones.",
+      "Boots are brown, matching the earthy palette."
+    ],
+    "mistakes": [
+      "Using a neon orange for the gi instead of a warm, slightly muted orange.",
+      "Making the undershirt too dark or purple.",
+      "Using pure black for the hair instead of a very dark gray."
+    ],
+    "parts": [
+      {
+        "id": "hair",
+        "label": "Hair",
+        "h": 0,
+        "s": 0,
+        "b": 12,
+        "description": "Hair or head color.",
+        "tricky": "Often darker or lighter than memory suggests."
+      },
+      {
+        "id": "skin",
+        "label": "Skin",
+        "h": 30,
+        "s": 60,
+        "b": 72,
+        "description": "Skin tone.",
+        "tricky": "Subtle undertones matter for accuracy."
+      },
+      {
+        "id": "gi",
+        "label": "Gi",
+        "h": 28,
+        "s": 88,
+        "b": 82,
+        "description": "Gi or training uniform color.",
+        "tricky": "Orange or uniform colors are often oversaturated."
+      },
+      {
+        "id": "undershirt",
+        "label": "Undershirt",
+        "h": 215,
+        "s": 70,
+        "b": 55,
+        "description": "Undershirt color.",
+        "tricky": "Undershirt color may be darker than expected."
+      },
+      {
+        "id": "boots",
+        "label": "Boots",
+        "h": 25,
+        "s": 65,
+        "b": 42,
+        "description": "Boot color.",
+        "tricky": "Brown boots vary widely in warmth."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Goku have?",
+        "a": "Goku has 5 color parts: hair (black), skin (tan), gi (orange), undershirt (blue), and boots (brown)."
+      },
+      {
+        "q": "What difficulty is Goku?",
+        "a": "Medium. The orange and blue need careful matching to score high."
+      },
+      {
+        "q": "Can I replay Goku multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Goku in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Goku could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "naruto",
+    "name": "Naruto",
+    "series": "Naruto",
+    "category": "Anime",
+    "emoji": "🍥",
+    "difficulty": "Medium",
+    "description": "Naruto Uzumaki's orange jumpsuit and blonde hair are iconic. His palette is bold but nuanced, with a blue headband and black cheek markings adding complexity.",
+    "difficultyReason": "Naruto's orange is very specific, and the blue headband is often misremembered. The cheek markings are small but easy to forget.",
+    "tips": [
+      "The jumpsuit is a bright, warm orange — not red-orange.",
+      "Hair is a golden blonde, not pale yellow.",
+      "The headband is a medium blue with a silver plate.",
+      "Cheek markings are dark, almost black.",
+      "Skin is light tan with warm undertones."
+    ],
+    "mistakes": [
+      "Making the jumpsuit too red or too dark.",
+      "Using a pale yellow for the hair instead of golden blonde.",
+      "Forgetting the cheek markings — they're part of the score."
+    ],
+    "parts": [
+      {
+        "id": "hair",
+        "label": "Hair",
+        "h": 48,
+        "s": 88,
+        "b": 88,
+        "description": "Hair or head color.",
+        "tricky": "Often darker or lighter than memory suggests."
+      },
+      {
+        "id": "skin",
+        "label": "Skin",
+        "h": 28,
+        "s": 55,
+        "b": 78,
+        "description": "Skin tone.",
+        "tricky": "Subtle undertones matter for accuracy."
+      },
+      {
+        "id": "jumpsuit",
+        "label": "Jumpsuit",
+        "h": 26,
+        "s": 92,
+        "b": 85,
+        "description": "Jumpsuit color.",
+        "tricky": "Bold colors can be misremembered."
+      },
+      {
+        "id": "headband",
+        "label": "Headband",
+        "h": 210,
+        "s": 70,
+        "b": 52,
+        "description": "Headband color.",
+        "tricky": "Small but distinct color accent."
+      },
+      {
+        "id": "markings",
+        "label": "Cheek Markings",
+        "h": 0,
+        "s": 0,
+        "b": 10,
+        "description": "Facial marking color.",
+        "tricky": "Facial markings are small but scoreable."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Naruto have?",
+        "a": "Naruto has 5 color parts: hair (blonde), skin (tan), jumpsuit (orange), headband (blue), and cheek markings (black)."
+      },
+      {
+        "q": "What difficulty is Naruto?",
+        "a": "Medium. The orange and blue need careful matching."
+      },
+      {
+        "q": "Can I replay Naruto multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Naruto in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Naruto could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "sailor-moon",
+    "name": "Sailor Moon",
+    "series": "Sailor Moon",
+    "category": "Anime",
+    "emoji": "🌙",
+    "difficulty": "Hard",
+    "description": "Sailor Moon's magical girl palette combines blonde hair, blue sailor collar, red bows, and white gloves. The variety of parts makes her one of the hardest characters to match perfectly.",
+    "difficultyReason": "Sailor Moon has 5 distinct parts and a wide range of colors, including subtle skin tones and a specific golden blonde.",
+    "tips": [
+      "Hair is a golden blonde, not platinum or straw yellow.",
+      "Skin is very light peach.",
+      "The sailor collar and skirt are the same blue.",
+      "The bows are a vivid red.",
+      "Use the breakdown table to keep track of all five parts."
+    ],
+    "mistakes": [
+      "Using a too-yellow or too-white blonde for the hair.",
+      "Mismatching the blue collar and skirt tones.",
+      "Making the red bows too dark or too pink."
+    ],
+    "parts": [
+      {
+        "id": "hair",
+        "label": "Hair",
+        "h": 50,
+        "s": 85,
+        "b": 92,
+        "description": "Hair or head color.",
+        "tricky": "Often darker or lighter than memory suggests."
+      },
+      {
+        "id": "skin",
+        "label": "Skin",
+        "h": 25,
+        "s": 45,
+        "b": 92,
+        "description": "Skin tone.",
+        "tricky": "Subtle undertones matter for accuracy."
+      },
+      {
+        "id": "collar",
+        "label": "Sailor Collar",
+        "h": 215,
+        "s": 65,
+        "b": 55,
+        "description": "Sailor collar color.",
+        "tricky": "Sailor collar should match the skirt exactly."
+      },
+      {
+        "id": "skirt",
+        "label": "Skirt",
+        "h": 215,
+        "s": 65,
+        "b": 55,
+        "description": "Skirt color.",
+        "tricky": "Skirt and collar should be the same blue."
+      },
+      {
+        "id": "bow",
+        "label": "Bow",
+        "h": 355,
+        "s": 88,
+        "b": 82,
+        "description": "Bow or ribbon color.",
+        "tricky": "Red bows can be too dark or too pink."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Sailor Moon have?",
+        "a": "Sailor Moon has 5 color parts: hair (blonde), skin (light peach), sailor collar (blue), skirt (blue), and bow (red)."
+      },
+      {
+        "q": "What difficulty is Sailor Moon?",
+        "a": "Hard. The variety of colors and subtle tones make her challenging."
+      },
+      {
+        "q": "Can I replay Sailor Moon multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Sailor Moon in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Sailor Moon could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "superman",
+    "name": "Superman",
+    "series": "DC Comics",
+    "category": "Superhero",
+    "emoji": "🦸",
+    "difficulty": "Easy",
+    "description": "Superman's costume is one of the most recognizable superhero palettes: blue suit, red cape, red boots, and the iconic S-shield. The bold, simple colors make him a great character for beginners.",
+    "difficultyReason": "Superman's palette is limited to bold primary colors, making him easy to approach.",
+    "tips": [
+      "Suit blue is a bright, saturated primary blue.",
+      "Cape and boots are the same vivid red.",
+      "Hair is black with a slight shine.",
+      "Skin is light with neutral undertones.",
+      "Match the blue and red first, then fine-tune the smaller details."
+    ],
+    "mistakes": [
+      "Using navy blue instead of bright blue for the suit.",
+      "Making the red too dark or too orange.",
+      "Using pure black for the hair instead of a very dark brown-black."
+    ],
+    "parts": [
+      {
+        "id": "suit",
+        "label": "Suit",
+        "h": 220,
+        "s": 82,
+        "b": 62,
+        "description": "The Suit color.",
+        "tricky": "Getting the exact shade right."
+      },
+      {
+        "id": "cape",
+        "label": "Cape",
+        "h": 355,
+        "s": 90,
+        "b": 78,
+        "description": "Cape color.",
+        "tricky": "Cape and suit colors are often close."
+      },
+      {
+        "id": "boots",
+        "label": "Boots",
+        "h": 355,
+        "s": 90,
+        "b": 78,
+        "description": "Boot color.",
+        "tricky": "Brown boots vary widely in warmth."
+      },
+      {
+        "id": "hair",
+        "label": "Hair",
+        "h": 0,
+        "s": 0,
+        "b": 10,
+        "description": "Hair or head color.",
+        "tricky": "Often darker or lighter than memory suggests."
+      },
+      {
+        "id": "skin",
+        "label": "Skin",
+        "h": 25,
+        "s": 35,
+        "b": 90,
+        "description": "Skin tone.",
+        "tricky": "Subtle undertones matter for accuracy."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Superman have?",
+        "a": "Superman has 5 color parts: suit (blue), cape (red), boots (red), hair (black), and skin (light)."
+      },
+      {
+        "q": "What difficulty is Superman?",
+        "a": "Easy. His bold primary colors are straightforward to match."
+      },
+      {
+        "q": "Can I replay Superman multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Superman in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Superman could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "batman",
+    "name": "Batman",
+    "series": "DC Comics",
+    "category": "Superhero",
+    "emoji": "🦇",
+    "difficulty": "Medium",
+    "description": "Batman's dark, muted palette is harder than it looks. His grey suit, black cape, yellow belt, and skin tone need careful matching to avoid muddy results.",
+    "difficultyReason": "The subtle differences between the grey suit, black cape, and skin tones make Batman tricky to score high on.",
+    "tips": [
+      "The suit is a medium grey, not silver or charcoal.",
+      "The cape and cowl are very dark, near black.",
+      "The utility belt is a bright yellow — don't make it orange.",
+      "Skin is a light neutral tone.",
+      "Focus on value contrast between the grey, black, and yellow."
+    ],
+    "mistakes": [
+      "Making the suit too dark — it's grey, not black.",
+      "Making the belt too orange or too pale.",
+      "Using pure black for the cape and cowl instead of a very dark grey."
+    ],
+    "parts": [
+      {
+        "id": "suit",
+        "label": "Suit",
+        "h": 220,
+        "s": 8,
+        "b": 45,
+        "description": "The Suit color.",
+        "tricky": "Getting the exact shade right."
+      },
+      {
+        "id": "cape",
+        "label": "Cape",
+        "h": 0,
+        "s": 0,
+        "b": 8,
+        "description": "Cape color.",
+        "tricky": "Cape and suit colors are often close."
+      },
+      {
+        "id": "belt",
+        "label": "Utility Belt",
+        "h": 50,
+        "s": 92,
+        "b": 92,
+        "description": "Belt or accessory color.",
+        "tricky": "Yellow accents can be too orange or pale."
+      },
+      {
+        "id": "skin",
+        "label": "Skin",
+        "h": 25,
+        "s": 30,
+        "b": 82,
+        "description": "Skin tone.",
+        "tricky": "Subtle undertones matter for accuracy."
+      },
+      {
+        "id": "cowl",
+        "label": "Cowl",
+        "h": 0,
+        "s": 0,
+        "b": 8,
+        "description": "Cowl or mask color.",
+        "tricky": "Near-black parts need careful brightness."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Batman have?",
+        "a": "Batman has 5 color parts: suit (grey), cape (black), utility belt (yellow), skin (light), and cowl (black)."
+      },
+      {
+        "q": "What difficulty is Batman?",
+        "a": "Medium. The subtle differences between grey and black are tricky."
+      },
+      {
+        "q": "Can I replay Batman multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Batman in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Batman could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "spider-man",
+    "name": "Spider-Man",
+    "series": "Marvel Comics",
+    "category": "Superhero",
+    "emoji": "🕷️",
+    "difficulty": "Hard",
+    "description": "Spider-Man's suit combines vivid red, deep blue, black webbing, and large white eye pieces. The tight pattern and bold colors make him a challenging character to match accurately.",
+    "difficultyReason": "Spider-Man has four very different colors including red, blue, black, and white, and the balance between them is precise.",
+    "tips": [
+      "The red is a vivid, slightly warm red.",
+      "The blue is a deep, saturated blue — not navy or light blue.",
+      "Webbing is black, not dark grey.",
+      "Eye pieces are white with a slight cool tint.",
+      "Spend extra time on the red-blue balance — it's the key to a high score."
+    ],
+    "mistakes": [
+      "Making the red too orange or too dark.",
+      "Using a light blue instead of the deep blue of the suit.",
+      "Making the webbing grey instead of black."
+    ],
+    "parts": [
+      {
+        "id": "red",
+        "label": "Suit Red",
+        "h": 355,
+        "s": 90,
+        "b": 78,
+        "description": "Red suit section.",
+        "tricky": "Red suit sections need precise hue."
+      },
+      {
+        "id": "blue",
+        "label": "Suit Blue",
+        "h": 220,
+        "s": 82,
+        "b": 48,
+        "description": "Blue suit section.",
+        "tricky": "Blue suit sections need careful saturation."
+      },
+      {
+        "id": "web",
+        "label": "Webbing",
+        "h": 0,
+        "s": 0,
+        "b": 6,
+        "description": "Webbing pattern color.",
+        "tricky": "Webbing should be dark, not grey."
+      },
+      {
+        "id": "eyes",
+        "label": "Eye Pieces",
+        "h": 210,
+        "s": 10,
+        "b": 96,
+        "description": "Eye color.",
+        "tricky": "Small detail often overlooked."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Spider-Man have?",
+        "a": "Spider-Man has 4 color parts: suit red, suit blue, webbing (black), and eye pieces (white)."
+      },
+      {
+        "q": "What difficulty is Spider-Man?",
+        "a": "Hard. The red, blue, black, and white balance is precise."
+      },
+      {
+        "q": "Can I replay Spider-Man multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Spider-Man in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Spider-Man could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "mickey-mouse",
+    "name": "Mickey Mouse",
+    "series": "Disney",
+    "category": "Disney",
+    "emoji": "🐭",
+    "difficulty": "Easy",
+    "description": "Mickey Mouse is the face of Disney. His simple black body, red shorts, yellow shoes, and white gloves are a classic, beginner-friendly palette.",
+    "difficultyReason": "Mickey's colors are bold and limited, making him one of the easiest characters to match.",
+    "tips": [
+      "Body is black — but use a very dark grey, not pure black, for better scoring.",
+      "Shorts are a vivid red.",
+      "Shoes are a bright, warm yellow.",
+      "Gloves are white, slightly warm.",
+      "Face skin is a light peach tone."
+    ],
+    "mistakes": [
+      "Using pure black for the body instead of a very dark grey.",
+      "Making the red shorts too dark or too orange.",
+      "Forgetting the gloves are white, not skin-colored."
+    ],
+    "parts": [
+      {
+        "id": "body",
+        "label": "Body",
+        "h": 0,
+        "s": 0,
+        "b": 8,
+        "description": "The main body color.",
+        "tricky": "Most players oversaturate or brighten this part."
+      },
+      {
+        "id": "face",
+        "label": "Face",
+        "h": 25,
+        "s": 45,
+        "b": 88,
+        "description": "The Face color.",
+        "tricky": "Getting the exact shade right."
+      },
+      {
+        "id": "shorts",
+        "label": "Shorts",
+        "h": 355,
+        "s": 88,
+        "b": 82,
+        "description": "Shorts color.",
+        "tricky": "Bright colors can be oversaturated."
+      },
+      {
+        "id": "shoes",
+        "label": "Shoes",
+        "h": 50,
+        "s": 92,
+        "b": 92,
+        "description": "Shoe color.",
+        "tricky": "Dark parts can be mistaken for pure black."
+      },
+      {
+        "id": "gloves",
+        "label": "Gloves",
+        "h": 40,
+        "s": 10,
+        "b": 98,
+        "description": "Glove color.",
+        "tricky": "White gloves may have warm or cool tints."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Mickey Mouse have?",
+        "a": "Mickey Mouse has 5 color parts: body (black), face (peach), shorts (red), shoes (yellow), and gloves (white)."
+      },
+      {
+        "q": "What difficulty is Mickey Mouse?",
+        "a": "Easy. His bold, limited palette is beginner-friendly."
+      },
+      {
+        "q": "Can I replay Mickey Mouse multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Mickey Mouse in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Mickey Mouse could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "elsa",
+    "name": "Elsa",
+    "series": "Frozen",
+    "category": "Disney",
+    "emoji": "❄️",
+    "difficulty": "Hard",
+    "description": "Elsa's ice queen palette features pale skin, platinum blonde hair, a shimmering blue dress, white cape, and cool blue eyes. The subtle, light colors make her one of the hardest characters to match.",
+    "difficultyReason": "Elsa's palette is full of light, desaturated colors that are easy to over-saturate or misjudge in brightness.",
+    "tips": [
+      "Hair is a very light, cool blonde — almost white.",
+      "Skin is pale with cool, pink undertones.",
+      "Dress is a cool, icy blue — not purple or teal.",
+      "Cape is white with a slight cool tint.",
+      "Eyes are a light blue that matches the dress palette."
+    ],
+    "mistakes": [
+      "Making the hair too yellow or too dark.",
+      "Over-saturating the dress blue.",
+      "Making the skin too warm or too dark."
+    ],
+    "parts": [
+      {
+        "id": "skin",
+        "label": "Skin",
+        "h": 25,
+        "s": 25,
+        "b": 92,
+        "description": "Skin tone.",
+        "tricky": "Subtle undertones matter for accuracy."
+      },
+      {
+        "id": "hair",
+        "label": "Hair",
+        "h": 55,
+        "s": 35,
+        "b": 96,
+        "description": "Hair or head color.",
+        "tricky": "Often darker or lighter than memory suggests."
+      },
+      {
+        "id": "dress",
+        "label": "Dress",
+        "h": 200,
+        "s": 55,
+        "b": 78,
+        "description": "Dress color.",
+        "tricky": "Dress color is often the focal point."
+      },
+      {
+        "id": "cape",
+        "label": "Cape",
+        "h": 210,
+        "s": 10,
+        "b": 98,
+        "description": "Cape color.",
+        "tricky": "Cape and suit colors are often close."
+      },
+      {
+        "id": "eyes",
+        "label": "Eyes",
+        "h": 200,
+        "s": 45,
+        "b": 82,
+        "description": "Eye color.",
+        "tricky": "Small detail often overlooked."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Elsa have?",
+        "a": "Elsa has 5 color parts: skin (pale), hair (blonde), dress (blue), cape (white), and eyes (blue)."
+      },
+      {
+        "q": "What difficulty is Elsa?",
+        "a": "Hard. Her light, desaturated colors are easy to misjudge."
+      },
+      {
+        "q": "Can I replay Elsa multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Elsa in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Elsa could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "simba",
+    "name": "Simba",
+    "series": "The Lion King",
+    "category": "Disney",
+    "emoji": "🦁",
+    "difficulty": "Medium",
+    "description": "Simba's warm lion palette includes golden-tan fur, a rich brown mane, pink nose, and yellow-brown eyes. The earthy tones are challenging but satisfying to match.",
+    "difficultyReason": "Simba's palette is mostly warm earth tones, so the differences between fur, mane, and nose are subtle.",
+    "tips": [
+      "Body fur is a warm golden tan.",
+      "Mane is a rich, warm brown.",
+      "Nose is a soft pink — not red or brown.",
+      "Eyes are a yellow-brown with a warm tone.",
+      "Pay attention to saturation — Simba's colors are warm but not neon."
+    ],
+    "mistakes": [
+      "Making the body too orange or too yellow.",
+      "Making the mane too dark or too red.",
+      "Forgetting the nose is pink."
+    ],
+    "parts": [
+      {
+        "id": "body",
+        "label": "Body",
+        "h": 35,
+        "s": 72,
+        "b": 78,
+        "description": "The main body color.",
+        "tricky": "Most players oversaturate or brighten this part."
+      },
+      {
+        "id": "mane",
+        "label": "Mane",
+        "h": 25,
+        "s": 78,
+        "b": 38,
+        "description": "Mane or head fur color.",
+        "tricky": "Mane color is often darker than the body."
+      },
+      {
+        "id": "nose",
+        "label": "Nose",
+        "h": 350,
+        "s": 45,
+        "b": 82,
+        "description": "Nose color.",
+        "tricky": "Small pink details are easy to miss."
+      },
+      {
+        "id": "eyes",
+        "label": "Eyes",
+        "h": 45,
+        "s": 70,
+        "b": 55,
+        "description": "Eye color.",
+        "tricky": "Small detail often overlooked."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Simba have?",
+        "a": "Simba has 4 color parts: body (golden tan), mane (brown), nose (pink), and eyes (yellow-brown)."
+      },
+      {
+        "q": "What difficulty is Simba?",
+        "a": "Medium. The warm earth tones are subtle but distinct."
+      },
+      {
+        "q": "Can I replay Simba multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Simba in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Simba could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "mario",
+    "name": "Mario",
+    "series": "Super Mario",
+    "category": "Video Game",
+    "emoji": "🍄",
+    "difficulty": "Easy",
+    "description": "Mario's classic red hat, blue overalls, and brown boots are one of the most famous color combinations in video games. His palette is perfect for beginners.",
+    "difficultyReason": "Mario's colors are bold, primary, and limited, making him easy to match.",
+    "tips": [
+      "Hat and shirt are the same bright red.",
+      "Overalls are a bright blue, not navy.",
+      "Gloves are white.",
+      "Boots are brown with warm undertones.",
+      "Match the red and blue first, then fine-tune the rest."
+    ],
+    "mistakes": [
+      "Using dark red or maroon for the hat.",
+      "Making the overalls too dark or purple.",
+      "Forgetting the gloves are white."
+    ],
+    "parts": [
+      {
+        "id": "hat",
+        "label": "Hat",
+        "h": 355,
+        "s": 90,
+        "b": 82,
+        "description": "Hat color.",
+        "tricky": "Red hats can lean orange or crimson."
+      },
+      {
+        "id": "overalls",
+        "label": "Overalls",
+        "h": 220,
+        "s": 82,
+        "b": 58,
+        "description": "Overalls color.",
+        "tricky": "Blue overalls are brighter than navy."
+      },
+      {
+        "id": "shirt",
+        "label": "Shirt",
+        "h": 355,
+        "s": 90,
+        "b": 82,
+        "description": "Shirt color.",
+        "tricky": "Often matches another part, but not always."
+      },
+      {
+        "id": "gloves",
+        "label": "Gloves",
+        "h": 40,
+        "s": 10,
+        "b": 98,
+        "description": "Glove color.",
+        "tricky": "White gloves may have warm or cool tints."
+      },
+      {
+        "id": "boots",
+        "label": "Boots",
+        "h": 25,
+        "s": 70,
+        "b": 38,
+        "description": "Boot color.",
+        "tricky": "Brown boots vary widely in warmth."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Mario have?",
+        "a": "Mario has 5 color parts: hat (red), overalls (blue), shirt (red), gloves (white), and boots (brown)."
+      },
+      {
+        "q": "What difficulty is Mario?",
+        "a": "Easy. His bold, primary colors are straightforward."
+      },
+      {
+        "q": "Can I replay Mario multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Mario in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Mario could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "sonic",
+    "name": "Sonic",
+    "series": "Sonic the Hedgehog",
+    "category": "Video Game",
+    "emoji": "🦔",
+    "difficulty": "Medium",
+    "description": "Sonic the Hedgehog is known for his bright blue fur, peach skin, white gloves, and red shoes. His colors are iconic but the blue and peach can be tricky to get right.",
+    "difficultyReason": "Sonic's blue is a specific bright cyan-blue, and the peach skin is subtle and easy to over-saturate.",
+    "tips": [
+      "Body fur is a bright cyan-blue — not navy or sky blue.",
+      "Skin is a light peach, not orange or pink.",
+      "Gloves are white.",
+      "Shoes are red with a slight warm tone.",
+      "Eyes are green — a detail many players forget."
+    ],
+    "mistakes": [
+      "Making the blue too dark or too purple.",
+      "Making the skin too orange or too dark.",
+      "Forgetting the eyes are green."
+    ],
+    "parts": [
+      {
+        "id": "body",
+        "label": "Body",
+        "h": 205,
+        "s": 92,
+        "b": 72,
+        "description": "The main body color.",
+        "tricky": "Most players oversaturate or brighten this part."
+      },
+      {
+        "id": "skin",
+        "label": "Skin",
+        "h": 22,
+        "s": 55,
+        "b": 85,
+        "description": "Skin tone.",
+        "tricky": "Subtle undertones matter for accuracy."
+      },
+      {
+        "id": "gloves",
+        "label": "Gloves",
+        "h": 40,
+        "s": 10,
+        "b": 98,
+        "description": "Glove color.",
+        "tricky": "White gloves may have warm or cool tints."
+      },
+      {
+        "id": "shoes",
+        "label": "Shoes",
+        "h": 355,
+        "s": 88,
+        "b": 78,
+        "description": "Shoe color.",
+        "tricky": "Dark parts can be mistaken for pure black."
+      },
+      {
+        "id": "eyes",
+        "label": "Eyes",
+        "h": 140,
+        "s": 65,
+        "b": 55,
+        "description": "Eye color.",
+        "tricky": "Small detail often overlooked."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Sonic have?",
+        "a": "Sonic has 5 color parts: body (blue), skin (peach), gloves (white), shoes (red), and eyes (green)."
+      },
+      {
+        "q": "What difficulty is Sonic?",
+        "a": "Medium. The bright blue and subtle peach need careful matching."
+      },
+      {
+        "q": "Can I replay Sonic multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Sonic in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Sonic could show up any day."
+      }
+    ]
+  },
+  {
+    "slug": "kirby",
+    "name": "Kirby",
+    "series": "Kirby",
+    "category": "Video Game",
+    "emoji": "🍓",
+    "difficulty": "Easy",
+    "description": "Kirby is a small pink puffball with red feet, red cheeks, and blue eyes. His simple, rounded design makes him one of the easiest and most fun characters to match.",
+    "difficultyReason": "Kirby's palette is very limited and his colors are distinct, making him beginner-friendly.",
+    "tips": [
+      "Body is a soft, warm pink — not magenta or peach.",
+      "Cheeks and feet are a warm red.",
+      "Eyes are a medium blue.",
+      "Keep the body bright and cheerful.",
+      "Match the pink body first, then the red and blue accents."
+    ],
+    "mistakes": [
+      "Making the body too magenta or too pale.",
+      "Making the cheeks and feet too dark or purple.",
+      "Using a dark blue for the eyes instead of a medium blue."
+    ],
+    "parts": [
+      {
+        "id": "body",
+        "label": "Body",
+        "h": 330,
+        "s": 65,
+        "b": 88,
+        "description": "The main body color.",
+        "tricky": "Most players oversaturate or brighten this part."
+      },
+      {
+        "id": "cheeks",
+        "label": "Cheeks",
+        "h": 355,
+        "s": 85,
+        "b": 82,
+        "description": "Cheek marking color.",
+        "tricky": "Small markings are easy to forget."
+      },
+      {
+        "id": "feet",
+        "label": "Feet",
+        "h": 355,
+        "s": 85,
+        "b": 82,
+        "description": "Foot color.",
+        "tricky": "Small foot color accent."
+      },
+      {
+        "id": "eyes",
+        "label": "Eyes",
+        "h": 210,
+        "s": 70,
+        "b": 58,
+        "description": "Eye color.",
+        "tricky": "Small detail often overlooked."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many color parts does Kirby have?",
+        "a": "Kirby has 4 color parts: body (pink), cheeks (red), feet (red), and eyes (blue)."
+      },
+      {
+        "q": "What difficulty is Kirby?",
+        "a": "Easy. His limited, distinct colors are beginner-friendly."
+      },
+      {
+        "q": "Can I replay Kirby multiple times?",
+        "a": "Yes — practice mode has no limit on attempts."
+      },
+      {
+        "q": "Why isn't Kirby in the daily challenge today?",
+        "a": "The daily challenge picks one character based on the UTC date. Kirby could show up any day."
+      }
+    ]
+  }
+]
