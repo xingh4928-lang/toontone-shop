@@ -36,7 +36,7 @@ export function CookieConsent() {
     <div className="fixed bottom-0 left-0 right-0 z-50 bg-bg-surface border-t border-border-default p-4 shadow-2xl">
       <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-4">
         <p className="text-sm text-text-secondary flex-1">
-          We use Google Analytics 4 cookies to understand how visitors use Toon Tone. Your game data stays in your browser.{" "}
+          We use Google Analytics 4 and Microsoft Clarity cookies to understand how visitors use Toon Tone. Your game data stays in your browser.{" "}
           <a href="/privacy/" className="text-accent-info hover:underline">
             Privacy Policy
           </a>

@@ -4,6 +4,7 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
+import { MicrosoftClarity } from "@/components/MicrosoftClarity";
 import { CookieConsent } from "@/components/CookieConsent";
 
 export const metadata: Metadata = {
@@ -36,6 +37,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  other: {
+    "ahrefs-site-verification": "kHO8rKlzWjOjiOGKVSYeXQ",
+  },
 };
 
 export const viewport = {
@@ -60,6 +64,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body>
         <GoogleAnalytics />
+        <MicrosoftClarity />
         <ThemeProvider>
           <Nav />
           <main>{children}</main>
